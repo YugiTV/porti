@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+html, body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    color: black;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(10, 2, 19);
+}
+
+main {
+    flex: 1;
+    padding: 2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header, footer {
+    background-color: #3d00a0;
+    color: white;
+    padding: 1em;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.conteudo-principal {
+    order: 1;
+    width: 70%;
+    text-align: center;
+    margin-right: 350px;
+}
+
+.texto-secao {
+    background-color: #333;
+    border: 1px solid #3d00a0;
+    border-radius: 8px;
+    padding: 2em;
+    margin-bottom: 2em;
+}
+
+.texto-secao p {
+    color: white;
+}
+
+.foto-container {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #3d00a0;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.foto-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.projetos-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2em;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.projeto-item {
+    background-color: #333;
+    border: 2px solid #3d00a0;
+    border-radius: 8px;
+    padding: 1.5em;
+    width: calc(33% - 2em);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    color: white;
+}
+
+.projeto-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1em;
+}
+
+.projeto-item h2 {
+    color: #3d00a0;
+    margin-bottom: 0.5em;
+}
+
+.projeto-item p {
+    color: white;
+}
+
+.contato-info {
+    border: 2px solid white;
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #3d00a0;
+    width: 330px;
+}
+
+.contato-info label {
+    color: white;
+}
+
+.contato-info input,
+.contato-info textarea {
+    color: black;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    max-width: 400px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: left;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+}
+
+.envio {
+    padding: 0.5em;
+    cursor: pointer;
+    color: white;
+    background-color: transparent;
+    border: 1px solid white;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border-radius: 4px;
+}
+
+.envio:hover {
+    background-color: white;
+    color: #3d00a0;
+}
+
+#mensagem-sucesso {
+    color: green;
+    font-weight: bold;
+    margin-top: 1em;
+}
+
+.oculto {
+    display: none;
+}
+
+.sobre-mim-container {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 2em;
+    width: 80%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2em;
+    background-color: #333;
+    border: 2px solid #3d00a0;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.foto-sobre-container {
+    flex-shrink: 0;
+}
+
+.foto-sobre-container img {
+    width: 250px;
+    height: 250px;
+    border-radius: 60% 40%;
+    object-fit: cover;
+    border: 5px solid #3d00a0;
+}
+
+.texto-sobre {
+    text-align: left;
+    color: white;
+}

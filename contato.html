@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contato</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="jv/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Contato</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre Mim</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <div class="contato-info">
+        <form id="form-contato">
+          <label>Nome:<input type="text" name="nome" required></label>
+          <label>E-mail:<input type="email" name="email" required></label>
+          <label>Assunto:<input type="text" name="assunto" required></label>
+          <label>Mensagem:<textarea name="mensagem" required></textarea></label>
+          <button type="submit" class="envio">Enviar</button>
+        </form>
+        <p id="mensagem-sucesso" class="oculto">Mensagem enviada com sucesso!</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 - Meu Nome</p>
+  </footer>
+</body>
+</html>
